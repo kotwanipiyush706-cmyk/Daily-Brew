@@ -1,0 +1,3 @@
+- id: kb-009
+  topic: brewing
+  text: To prepare Daily Brew Instant Coffee, mix 1 teaspoon (2 g) of coffee with 150 ml hot water or cold milk and stir well. For iced coffee, dissolve in 30 ml warm water first, then add cold milk and ice.

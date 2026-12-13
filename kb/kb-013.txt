@@ -1,0 +1,3 @@
+- id: kb-013
+  topic: caffeine
+  text: One 250 ml brewed cup of Daily Brew Medium Roast Arabica Beans contains roughly 95–120 mg of caffeine depending on grind size and brew time. We do not currently sell decaf coffee.

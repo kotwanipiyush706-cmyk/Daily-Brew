@@ -1,0 +1,3 @@
+- id: kb-016
+  topic: orders
+  text: Orders can be cancelled or modified within 2 hours of placement before dispatch. Once packed or shipped, cancellations are not possible—please refuse delivery or request a return after delivery.

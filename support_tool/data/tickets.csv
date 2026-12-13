@@ -1,0 +1,101 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-12-07T14:33:00,whatsapp,"I never got my coffee, refund please",open
+T504,9895822412,2026-12-10T15:14:00,email,"I never got my coffee, refund please",open
+T505,9842868828,2026-12-06T17:18:00,whatsapp,Can you share the AWB number for my latest order?,open
+T506,9883197857,2026-12-10T01:10:00,email,Can you share the AWB number for my latest order?,open
+T507,9814265799,2026-12-11T16:45:00,whatsapp,"Order shows packed since yesterday, when will it ship?",open
+T508,9841227216,2026-12-10T18:53:00,email,"My package has been stuck in transit for days, please check!",open
+T509,9885329037,2026-12-06T15:55:00,email,"Delivery guy didn't call and marked returned, help!",open
+T510,9866306997,2026-12-08T07:05:00,whatsapp,"Order shows packed since yesterday, when will it ship?",open
+T511,9868548403,2026-12-08T23:54:00,whatsapp,"Hi, any tracking update on my Daily Brew order?",open
+T512,9894214382,2026-12-07T17:08:00,email,"My package has been stuck in transit for days, please check!",closed
+T513,9867276174,2026-12-03T02:25:00,email,"My package has been stuck in transit for days, please check!",open
+T514,9878608612,2026-12-06T06:38:00,email,"Cold brew bottle hasn't arrived yet, urgent!",open
+T515,9813885234,2026-12-11T14:28:00,whatsapp,"Hi, any tracking update on my Daily Brew order?",open
+T516,9820251466,2026-12-08T10:02:00,email,"I never got my coffee, refund please",closed
+T517,9857219209,2026-12-05T06:32:00,email,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T518,9818181586,2026-12-05T19:15:00,whatsapp,"Order shows packed since yesterday, when will it ship?",open
+T519,9882399599,2026-12-07T22:11:00,email,"My package has been stuck in transit for days, please check!",closed
+T520,9848658617,2026-12-09T09:50:00,whatsapp,"My package has been stuck in transit for days, please check!",open
+T521,9893926371,2026-12-05T11:33:00,whatsapp,"Cold brew bottle hasn't arrived yet, urgent!",open
+T522,9811994519,2026-12-01T18:16:00,whatsapp,Can you share the AWB number for my latest order?,closed
+T523,9885776373,2026-12-11T13:33:00,email,"I never got my coffee, refund please",closed
+T524,9838859907,2026-12-03T14:22:00,whatsapp,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T525,9863118906,2026-12-04T04:49:00,whatsapp,"Delivery guy didn't call and marked returned, help!",closed
+T526,9820570592,2026-12-11T22:29:00,email,"Hi, any tracking update on my Daily Brew order?",closed
+T527,9819289546,2026-12-06T14:45:00,whatsapp,"Order shows packed since yesterday, when will it ship?",closed
+T528,9887925434,2026-12-08T06:00:00,email,"I never got my coffee, refund please",closed
+T529,9837326368,2026-12-01T19:08:00,whatsapp,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T530,9840291214,2026-12-12T01:00:00,email,"Delivery guy didn't call and marked returned, help!",closed
+T531,9852018286,2026-12-12T00:04:00,whatsapp,Can you share the AWB number for my latest order?,closed
+T532,9867279295,2026-12-05T20:48:00,whatsapp,"Hi, any tracking update on my Daily Brew order?",open
+T533,9820043277,2026-12-05T11:51:00,email,"I never got my coffee, refund please",open
+T534,9839254705,2026-12-08T00:33:00,whatsapp,"Order shows packed since yesterday, when will it ship?",closed
+T535,9887054398,2026-12-01T21:50:00,whatsapp,"Delivery guy didn't call and marked returned, help!",closed
+T536,9855617282,2026-12-06T13:48:00,whatsapp,"I never got my coffee, refund please",closed
+T537,9894322033,2026-12-05T22:13:00,email,where is my order??,open
+T538,9867503414,2026-12-04T14:43:00,whatsapp,Can you share the AWB number for my latest order?,closed
+T539,9831682744,2026-12-01T13:52:00,email,Can you share the AWB number for my latest order?,closed
+T540,9885957578,2026-12-06T07:53:00,whatsapp,where is my order??,closed
+T541,9826090908,2026-12-04T11:11:00,whatsapp,where is my order??,open
+T542,9857219209,2026-12-05T16:13:00,whatsapp,Can you share the AWB number for my latest order?,closed
+T543,9848605268,2026-12-05T09:12:00,email,"I never got my coffee, refund please",open
+T544,9840291214,2026-12-04T06:45:00,email,"My package has been stuck in transit for days, please check!",open
+T545,9889212676,2026-12-08T14:08:00,email,"I never got my coffee, refund please",closed
+T546,9846023439,2026-12-10T13:14:00,whatsapp,"I never got my coffee, refund please",closed
+T547,9872270726,2026-12-10T04:53:00,whatsapp,Can you share the AWB number for my latest order?,closed
+T548,9828208520,2026-12-09T07:33:00,whatsapp,"I never got my coffee, refund please",open
+T549,9870897765,2026-12-05T22:27:00,email,"I never got my coffee, refund please",closed
+T550,9891734598,2026-12-05T10:28:00,email,where is my order??,open
+T551,9897705310,2026-12-07T03:38:00,email,"I never got my coffee, refund please",open
+T552,9841774346,2026-12-10T11:00:00,whatsapp,"Delivery guy didn't call and marked returned, help!",closed
+T553,9841711468,2026-12-07T16:54:00,email,"Hi, any tracking update on my Daily Brew order?",open
+T554,9871308842,2026-12-07T01:41:00,whatsapp,"My package has been stuck in transit for days, please check!",closed
+T555,9853779528,2026-12-04T07:39:00,email,"Delivery guy didn't call and marked returned, help!",open
+T556,9893926371,2026-12-03T16:37:00,whatsapp,"Order shows packed since yesterday, when will it ship?",closed
+T557,9838898923,2026-12-11T08:52:00,whatsapp,where is my order??,closed
+T558,9897302916,2026-12-02T05:48:00,email,"My package has been stuck in transit for days, please check!",closed
+T559,9874893936,2026-12-03T01:41:00,email,"I never got my coffee, refund please",closed
+T560,9866306997,2026-12-12T07:48:00,email,"Order shows packed since yesterday, when will it ship?",closed
+T561,9873560289,2026-12-04T00:03:00,email,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T562,9893940940,2026-12-06T09:30:00,email,where is my order??,closed
+T563,9837321124,2026-12-10T02:58:00,whatsapp,"I never got my coffee, refund please",closed
+T564,9882070937,2026-12-04T14:26:00,whatsapp,"Hi, any tracking update on my Daily Brew order?",closed
+T565,9845617024,2026-12-05T18:11:00,email,Can you share the AWB number for my latest order?,closed
+T566,9897971488,2026-12-10T11:50:00,whatsapp,where is my order??,open
+T567,9893955206,2026-12-04T03:41:00,whatsapp,"Order shows packed since yesterday, when will it ship?",closed
+T568,9823212812,2026-12-11T06:46:00,whatsapp,"I never got my coffee, refund please",open
+T569,9865541117,2026-12-10T03:01:00,whatsapp,"Order shows packed since yesterday, when will it ship?",open
+T570,9829175900,2026-12-09T05:26:00,whatsapp,where is my order??,closed
+T571,9890070438,2026-12-03T00:40:00,whatsapp,"Order shows packed since yesterday, when will it ship?",open
+T572,9853936531,2026-12-03T02:40:00,whatsapp,where is my order??,open
+T573,9816679008,2026-12-08T06:44:00,whatsapp,"My package has been stuck in transit for days, please check!",open
+T574,9853936531,2026-12-05T15:44:00,whatsapp,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T575,9870211891,2026-12-08T17:20:00,email,"Hi, any tracking update on my Daily Brew order?",open
+T576,9860628276,2026-12-06T00:51:00,email,"My package has been stuck in transit for days, please check!",open
+T577,9883089925,2026-12-10T06:48:00,email,"Hi, any tracking update on my Daily Brew order?",open
+T578,9864280720,2026-12-08T06:04:00,whatsapp,Can you share the AWB number for my latest order?,open
+T579,9895282470,2026-12-11T07:56:00,email,"I never got my coffee, refund please",closed
+T580,9843374088,2026-12-06T08:14:00,whatsapp,where is my order??,closed
+T581,9835848226,2026-12-06T11:53:00,whatsapp,where is my order??,open
+T582,9851837852,2026-12-11T03:51:00,whatsapp,where is my order??,open
+T583,9888458327,2026-12-06T13:55:00,whatsapp,"Hi, any tracking update on my Daily Brew order?",closed
+T584,9848605268,2026-12-05T06:41:00,email,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T585,9831079846,2026-12-03T13:43:00,whatsapp,where is my order??,open
+T586,9812823170,2026-12-08T08:28:00,email,"Hi, any tracking update on my Daily Brew order?",open
+T587,9888979095,2026-12-12T04:33:00,email,"Hi, any tracking update on my Daily Brew order?",closed
+T588,9892097999,2026-12-08T14:36:00,whatsapp,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T589,9863118906,2026-12-09T08:42:00,email,"My package has been stuck in transit for days, please check!",closed
+T590,9869549527,2026-12-07T09:03:00,whatsapp,"Hi, any tracking update on my Daily Brew order?",open
+T591,9884252722,2026-12-06T16:49:00,email,"Hi, any tracking update on my Daily Brew order?",closed
+T592,9854098516,2026-12-03T02:38:00,whatsapp,"Order shows packed since yesterday, when will it ship?",closed
+T593,9841039390,2026-12-07T13:09:00,whatsapp,where is my order??,closed
+T594,9881688860,2026-12-10T01:51:00,email,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T595,9853936531,2026-12-05T09:53:00,email,"Order shows packed since yesterday, when will it ship?",closed
+T596,9816150444,2026-12-10T06:11:00,email,"Delivery guy didn't call and marked returned, help!",open
+T597,9841774346,2026-12-04T13:34:00,email,"Hi, any tracking update on my Daily Brew order?",closed
+T598,9898429450,2026-12-05T22:25:00,email,"Cold brew bottle hasn't arrived yet, urgent!",closed
+T599,9866267415,2026-12-08T23:55:00,email,"I never got my coffee, refund please",closed
+T600,9870251043,2026-12-07T11:47:00,whatsapp,"Delivery guy didn't call and marked returned, help!",open

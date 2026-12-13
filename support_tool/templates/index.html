@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brew Ops — Where Is My Order?</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot">DB</div>
+      <div>
+        <h1>Daily Brew Support Desk</h1>
+        <p class="subtitle">Order lookup, status-aware replies &amp; escalation flags (SQLite indexed)</p>
+      </div>
+    </div>
+    <div class="stats-grid" id="stats-grid">
+      <div class="stat-card">
+        <span class="stat-label">Total Orders</span>
+        <strong id="stat-orders">—</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Open Tickets</span>
+        <strong id="stat-tickets">—</strong>
+      </div>
+      <div class="stat-card stat-warn">
+        <span class="stat-label">Shipped &gt; 7d</span>
+        <strong id="stat-delayed">—</strong>
+      </div>
+      <div class="stat-card stat-danger">
+        <span class="stat-label">2+ Open Tickets</span>
+        <strong id="stat-multi">—</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Left Column: Order Search -->
+    <section class="panel search-panel">
+      <div class="panel-header">
+        <h2>1. Customer &amp; Order Lookup</h2>
+        <span class="hint">Phone, Order ID, or AWB — returns all orders newest first</span>
+      </div>
+      <form id="search-form" class="search-bar">
+        <input
+          id="search-input"
+          type="text"
+          placeholder="e.g. 9876500011, DB10231, BD772110"
+          autocomplete="off"
+        />
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+      <div class="quick-chips">
+        <span>Try:</span>
+        <button type="button" class="chip" data-query="9876500011">9876500011 (Asha R)</button>
+        <button type="button" class="chip" data-query="DB10231">DB10231</button>
+        <button type="button" class="chip" data-query="BD772110">BD772110 (AWB)</button>
+        <button type="button" class="chip" data-query="9876500033">9876500033 (Meera S)</button>
+      </div>
+      <div id="search-results" class="search-results">
+        <p class="empty-state">Search any phone number, order ID, or AWB to inspect the customer's full order history.</p>
+      </div>
+    </section>
+
+    <!-- Right Column: Open Tickets & Flags -->
+    <section class="panel queue-panel">
+      <div class="tabs-bar">
+        <div class="tabs">
+          <button type="button" class="tab active" data-tab="tickets">Open Tickets</button>
+          <button type="button" class="tab" data-tab="flags">Escalation Flags</button>
+        </div>
+        <div id="ticket-filters" class="filters">
+          <select id="flag-filter">
+            <option value="all">All Open Tickets</option>
+            <option value="flagged">Flagged Only</option>
+            <option value="delayed">Shipped &gt; 7 Days</option>
+            <option value="multi">2+ Open Tickets</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="tickets-view" class="tickets-list"></div>
+      <div id="flags-view" class="flags-view hidden"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

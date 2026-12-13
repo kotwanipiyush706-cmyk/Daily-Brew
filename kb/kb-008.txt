@@ -1,0 +1,3 @@
+- id: kb-008
+  topic: products
+  text: Daily Brew Medium Roast Arabica Beans (250 g pack) costs ₹399. Available as whole beans or pre-ground for French press, pour-over, or cold brew.

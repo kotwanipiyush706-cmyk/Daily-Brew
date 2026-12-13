@@ -1,0 +1,3 @@
+- id: kb-018
+  topic: products
+  text: Daily Brew Classic Cold Brew is ready-to-drink straight over ice, or you can dilute 1:1 with cold milk, oat milk, or tonic water for a lighter taste.

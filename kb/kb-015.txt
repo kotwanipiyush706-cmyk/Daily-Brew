@@ -1,0 +1,3 @@
+- id: kb-015
+  topic: offers
+  text: We offer free standard shipping across India on prepaid orders of ₹499 or more. Orders below ₹499 carry a ₹49 delivery fee; Cash on Delivery (COD) has an extra ₹30 handling charge.

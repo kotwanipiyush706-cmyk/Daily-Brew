@@ -1,0 +1,3 @@
+- id: kb-007
+  topic: products
+  text: Daily Brew Hazelnut Cold Brew (200 ml x 6 pack) is priced at ₹570 (MRP ₹630). It contains roasted Arabica coffee, filtered water, and natural hazelnut flavoring (tree-nut allergen warning; sugar-free and dairy-free).

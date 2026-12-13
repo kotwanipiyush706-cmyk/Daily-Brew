@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+support_tool/support.db
+cache_brew_buddy.json
+results_baseline.json
+results_improved.json
+eval/eval_report.json

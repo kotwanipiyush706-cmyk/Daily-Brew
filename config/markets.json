@@ -1,0 +1,33 @@
+{
+  "default_market": "IN",
+  "markets": {
+    "IN": {
+      "country": "India",
+      "currency": "INR",
+      "currency_symbol": "₹",
+      "languages": ["en", "hi-Latn"],
+      "shipping_sla": "Ships in 1-2 business days; delivery takes 3-7 business days depending on pin code.",
+      "free_shipping_threshold": 499,
+      "cod_fee": 30,
+      "support_channel": "support@dailybrew.in / WhatsApp",
+      "kb_overrides": {
+        "kb-004": "Orders ship in 1-2 business days. Delivery takes 3-7 business days depending on pin code. For order status, ask for the order number and hand over to the support team."
+      }
+    },
+    "AE": {
+      "country": "United Arab Emirates (Dubai)",
+      "currency": "AED",
+      "currency_symbol": "AED ",
+      "languages": ["en", "ar"],
+      "shipping_sla": "Same-day dispatch before 2 PM GST; Dubai delivery in 1-2 business days, other Emirates in 2-3 business days.",
+      "free_shipping_threshold": 120,
+      "cod_fee": 10,
+      "support_channel": "dubai-support@dailybrew.ae / WhatsApp UAE",
+      "price_multiplier_from_inr": 0.044,
+      "kb_overrides": {
+        "kb-004": "UAE orders dispatch same-day before 2 PM GST. Dubai delivery takes 1-2 business days (2-3 days for other Emirates). For order status, ask for the order number and hand over to the Dubai support team.",
+        "kb-015": "Free standard delivery across the UAE on orders of AED 120 or more. Orders below AED 120 carry an AED 15 delivery fee; Cash on Delivery has an AED 10 fee."
+      }
+    }
+  }
+}
